@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Faisal Khan — CS student at the University of Debrecen and Web Development Intern at LimeLightR. Personal portfolio.">
+  <meta name="author" content="Faisal Khan">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>Faisal Khan — CS Student & Web Developer</title>
+
+  <!-- Typography: Fraunces (display serif) + Inter Tight (refined sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 grid (per task requirements) — local copy, CDN fallback -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ─────────────────  NAVIGATION  ───────────────── -->
+<header class="site-nav" id="topbar">
+  <div class="container-xl d-flex align-items-center justify-content-between py-3">
+    <a href="#home" class="brand">
+      <span class="brand-mark">FK</span>
+      <span class="brand-name">Faisal Khan</span>
+    </a>
+    <nav class="nav-links d-none d-lg-flex">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#academics">Academics</a>
+      <a href="#favourites">Favourites</a>
+      <a href="#contact" class="nav-cta">Get in touch</a>
+    </nav>
+    <button class="menu-toggle d-lg-none" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#academics">Academics</a>
+    <a href="#favourites">Favourites</a>
+    <a href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ─────────────────  1 · HERO / ABOUT  ───────────────── -->
+<section id="home" class="hero" aria-labelledby="hero-title">
+  <a id="about" class="anchor-offset" aria-hidden="true"></a>
+  <div class="container-xl">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 hero-text">
+        <p class="eyebrow">
+          <span class="dot"></span>
+          Available for opportunities · Debrecen, Hungary
+        </p>
+        <h1 class="display-headline">
+          Hi, I'm <em>Faisal</em> &mdash;
+          a computer science student building thoughtful things on the web.
+        </h1>
+        <p class="lede">
+          Bachelor of Computer Science at the
+          <span class="underline-link">University of Debrecen</span>,
+          and a Web Development Intern at LimeLightR.
+          My north star is simple: become the best version of myself,
+          one project at a time.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View my work</a>
+          <a href="#contact" class="btn-ghost">Say hello &rarr;</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>5</strong><span>Years at Debrecen</span></li>
+          <li><strong>2026</strong><span>Graduating class</span></li>
+          <li><strong>1</strong><span>Stipendium Hungaricum</span></li>
+        </ul>
+      </div>
+      <div class="col-lg-5 hero-photo-col">
+        <figure class="hero-photo">
+          <img src="assets/faisal.jpg" alt="Faisal Khan standing by a lake at dusk" loading="eager">
+          <figcaption>Faisal &mdash; somewhere quiet, thinking forward.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+  <div class="hero-marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Curious</span><span>&bull;</span>
+      <span>Disciplined</span><span>&bull;</span>
+      <span>Lifelong learner</span><span>&bull;</span>
+      <span>Football &amp; MMA</span><span>&bull;</span>
+      <span>Coffee-fuelled</span><span>&bull;</span>
+      <span>Curious</span><span>&bull;</span>
+      <span>Disciplined</span><span>&bull;</span>
+      <span>Lifelong learner</span><span>&bull;</span>
+      <span>Football &amp; MMA</span><span>&bull;</span>
+      <span>Coffee-fuelled</span><span>&bull;</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────  2 · SKILLS  ───────────────── -->
+<section id="skills" class="section skills">
+  <div class="container-xl">
+    <div class="section-head row g-4">
+      <div class="col-lg-4">
+        <p class="section-label">02 / Skills</p>
+        <h2 class="section-title">Tools of the trade.</h2>
+      </div>
+      <div class="col-lg-7 offset-lg-1">
+        <p class="section-intro">
+          The languages and tools I've worked with across my degree and personal builds.
+          I lean toward fundamentals over fashion &mdash; learn one thing well, then the next.
+        </p>
+      </div>
+    </div>
+
+    <div class="skills-grid">
+      <article class="skill-card">
+        <header><span class="skill-num">01</span><h3>Java &amp; OOP</h3></header>
+        <p>Built coursework projects exercising classes, inheritance, polymorphism and clean object-oriented design.</p>
+        <ul class="tag-row"><li>Java</li><li>OOP</li><li>Inheritance</li></ul>
+      </article>
+
+      <article class="skill-card">
+        <header><span class="skill-num">02</span><h3>C / C++</h3></header>
+        <p>Lower-level programming exercises &mdash; pointers, memory, structs &mdash; for a deeper feel of how machines actually work.</p>
+        <ul class="tag-row"><li>C</li><li>C++</li><li>Memory</li></ul>
+      </article>
+
+      <article class="skill-card">
+        <header><span class="skill-num">03</span><h3>Web Development</h3></header>
+        <p>HTML, CSS and JavaScript with a focus on responsive layouts. Currently expanding into Bootstrap and modern CSS.</p>
+        <ul class="tag-row"><li>HTML5</li><li>CSS3</li><li>JS</li><li>Bootstrap</li></ul>
+      </article>
+
+      <article class="skill-card">
+        <header><span class="skill-num">04</span><h3>Responsive Design</h3></header>
+        <p>Mobile-first thinking, fluid grids, accessible typography. Building things that feel right on a phone <em>and</em> a 27&Prime; monitor.</p>
+        <ul class="tag-row"><li>RWD</li><li>Mobile-first</li><li>A11y</li></ul>
+      </article>
+
+      <article class="skill-card">
+        <header><span class="skill-num">05</span><h3>Soft Skills</h3></header>
+        <p>Self-discipline from gym and martial-arts mindset. Comfortable being the new person in a room and figuring it out.</p>
+        <ul class="tag-row"><li>Discipline</li><li>Curiosity</li><li>Adaptability</li></ul>
+      </article>
+
+      <article class="skill-card skill-card--accent">
+        <header><span class="skill-num">06</span><h3>Currently learning</h3></header>
+        <p>Sharpening JavaScript fundamentals, exploring data structures, and planning a deeper dive into databases &amp; backend.</p>
+        <ul class="tag-row"><li>JS deep-dive</li><li>DSA</li><li>Databases</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────  3 · PROJECTS  ───────────────── -->
+<section id="projects" class="section projects">
+  <div class="container-xl">
+    <div class="section-head row g-4">
+      <div class="col-lg-4">
+        <p class="section-label">03 / Projects</p>
+        <h2 class="section-title">Things I've <em>built</em>.</h2>
+      </div>
+      <div class="col-lg-7 offset-lg-1">
+        <p class="section-intro">
+          A small, honest list. Some are coursework, some are self-driven experiments,
+          and one is the very page you're reading. Each taught me something I didn't know before.
+        </p>
+      </div>
+    </div>
+
+    <div class="projects-list">
+
+      <article class="project-row" style="--i:1">
+        <div class="row align-items-center g-4">
+          <div class="col-md-2 project-num"><span>01</span></div>
+          <div class="col-md-5 project-meta">
+            <h3>Parallax Webpage</h3>
+            <p class="project-desc">
+              A single-page experiment with layered parallax scrolling &mdash; my first proper play with
+              CSS transforms, scroll events and visual storytelling on the web.
+            </p>
+          </div>
+          <div class="col-md-3 project-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+          <div class="col-md-2 project-tag"><span class="badge-soft">Self-driven</span></div>
+        </div>
+      </article>
+
+      <article class="project-row" style="--i:2">
+        <div class="row align-items-center g-4">
+          <div class="col-md-2 project-num"><span>02</span></div>
+          <div class="col-md-5 project-meta">
+            <h3>This Portfolio &mdash; LimeLightR Internship Task</h3>
+            <p class="project-desc">
+              A fully responsive personal site, hand-written and customised from a Bootstrap base.
+              Single-page, mobile-first, with a colour and type system I designed myself.
+            </p>
+          </div>
+          <div class="col-md-3 project-stack">
+            <span>Bootstrap 5</span><span>HTML5</span><span>CSS3</span><span>JS</span>
+          </div>
+          <div class="col-md-2 project-tag"><span class="badge-soft">Internship</span></div>
+        </div>
+      </article>
+
+      <article class="project-row" style="--i:3">
+        <div class="row align-items-center g-4">
+          <div class="col-md-2 project-num"><span>03</span></div>
+          <div class="col-md-5 project-meta">
+            <h3>Java &amp; OOP Coursework</h3>
+            <p class="project-desc">
+              A series of university assignments practising object-oriented design &mdash;
+              classes, inheritance, encapsulation, simple data structures, and a healthy respect for the compiler.
+            </p>
+          </div>
+          <div class="col-md-3 project-stack">
+            <span>Java</span><span>OOP</span><span>JUnit</span>
+          </div>
+          <div class="col-md-2 project-tag"><span class="badge-soft">Coursework</span></div>
+        </div>
+      </article>
+
+      <article class="project-row" style="--i:4">
+        <div class="row align-items-center g-4">
+          <div class="col-md-2 project-num"><span>04</span></div>
+          <div class="col-md-5 project-meta">
+            <h3>C / C++ Programming Exercises</h3>
+            <p class="project-desc">
+              Lower-level programming labs at Debrecen &mdash; pointers, memory management, file I/O.
+              The sort of work that quietly upgrades your intuition for everything you write afterwards.
+            </p>
+          </div>
+          <div class="col-md-3 project-stack">
+            <span>C</span><span>C++</span><span>Make</span>
+          </div>
+          <div class="col-md-2 project-tag"><span class="badge-soft">Coursework</span></div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="projects-footnote">
+      More to come &mdash; I'd rather ship a few things I genuinely understand than a long list I don't.
+    </p>
+  </div>
+</section>
+
+<!-- ─────────────────  4 · ACADEMICS  ───────────────── -->
+<section id="academics" class="section academics">
+  <div class="container-xl">
+    <div class="section-head row g-4">
+      <div class="col-lg-4">
+        <p class="section-label">04 / Academics</p>
+        <h2 class="section-title">The road so far.</h2>
+      </div>
+      <div class="col-lg-7 offset-lg-1">
+        <p class="section-intro">
+          I was always pulled toward computer science, and from a young age I knew I wanted to study abroad.
+          A Stipendium Hungaricum scholarship turned that idea into a plane ticket &mdash; and now,
+          after five years in Debrecen, I'm about to graduate.
+        </p>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline-item">
+        <div class="timeline-year">2014<br><span>&mdash;</span><br>2019</div>
+        <div class="timeline-body">
+          <h3>Sargodhian Spirit Trust Public School</h3>
+          <p class="timeline-where">Tando Allahyar, Sindh, Pakistan</p>
+          <p>
+            Where the foundations were laid &mdash; matriculation, friendships,
+            and the early curiosity about computers that quietly decided everything that came after.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline-item">
+        <div class="timeline-year">2021<br><span>&mdash;</span><br>2026</div>
+        <div class="timeline-body">
+          <h3>BSc Computer Science &mdash; University of Debrecen</h3>
+          <p class="timeline-where">Debrecen, Hungary</p>
+          <p>
+            Studied programming, OOP, C/C++, web development and the broad fundamentals of CS.
+            Five years of lectures, labs, late nights and slowly learning how to learn.
+          </p>
+          <ul class="timeline-tags">
+            <li>Stipendium Hungaricum scholar</li>
+            <li>Graduating 2026</li>
+            <li>Final-year</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="timeline-item timeline-item--future">
+        <div class="timeline-year">2026<br><span>&mdash;</span><br>next</div>
+        <div class="timeline-body">
+          <h3>What's next</h3>
+          <p class="timeline-where">Open to the world</p>
+          <p>
+            Heading toward roles where I can keep building &mdash; web, software, data &mdash;
+            and into a career that lets me keep growing as both an engineer and a person.
+          </p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ─────────────────  5 · FAVOURITES  ───────────────── -->
+<section id="favourites" class="section favourites">
+  <div class="container-xl">
+    <div class="section-head row g-4">
+      <div class="col-lg-4">
+        <p class="section-label">05 / Favourites</p>
+        <h2 class="section-title">A few of my <em>favourite</em> things.</h2>
+      </div>
+      <div class="col-lg-7 offset-lg-1">
+        <p class="section-intro">
+          Code is only half of me. The other half is gym sessions, football matches,
+          good coffee, and watching <em>Interstellar</em> for the eleventh time.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4 fav-grid">
+
+      <div class="col-md-6 col-lg-3">
+        <article class="fav-card">
+          <div class="fav-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="22" width="6" height="20" rx="1.5"/><rect x="52" y="22" width="6" height="20" rx="1.5"/><rect x="14" y="28" width="6" height="8" rx="1.5"/><rect x="44" y="28" width="6" height="8" rx="1.5"/><line x1="20" y1="32" x2="44" y2="32"/></svg>
+          </div>
+          <h3>Activities</h3>
+          <ul>
+            <li>Gym &amp; lifting</li>
+            <li>Self-improvement</li>
+            <li>Football</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <article class="fav-card">
+          <div class="fav-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 26 Q32 8 56 26"/><path d="M8 26 H56 V32 Q32 50 8 32 Z"/><line x1="14" y1="40" x2="50" y2="40"/></svg>
+          </div>
+          <h3>Foods</h3>
+          <ul>
+            <li>Shinwari</li>
+            <li>Burgers</li>
+            <li>Pizza</li>
+            <li>Coffee, always</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <article class="fav-card">
+          <div class="fav-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="22"/><polygon points="32,18 44,27 39,41 25,41 20,27"/><line x1="32" y1="18" x2="32" y2="10"/><line x1="44" y1="27" x2="52" y2="22"/><line x1="20" y1="27" x2="12" y2="22"/></svg>
+          </div>
+          <h3>Sports</h3>
+          <ul>
+            <li>Football</li>
+            <li>MMA</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <article class="fav-card">
+          <div class="fav-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="20"/><circle cx="32" cy="32" r="6"/><line x1="32" y1="12" x2="32" y2="20"/><line x1="32" y1="44" x2="32" y2="52"/><line x1="12" y1="32" x2="20" y2="32"/><line x1="44" y1="32" x2="52" y2="32"/></svg>
+          </div>
+          <h3>Films</h3>
+          <ul>
+            <li>Interstellar</li>
+            <li>Dune</li>
+          </ul>
+        </article>
+      </div>
+
+    </div>
+
+    <blockquote class="fav-quote">
+      <p>&ldquo;We used to look up at the sky and wonder at our place in the stars. Now we just look down and worry about our place in the dirt.&rdquo;</p>
+      <footer>&mdash; Cooper, <cite>Interstellar</cite></footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ─────────────────  CONTACT FOOTER  ───────────────── -->
+<section id="contact" class="contact">
+  <div class="container-xl">
+    <div class="row g-5 align-items-end">
+      <div class="col-lg-7">
+        <p class="section-label light">Get in touch</p>
+        <h2 class="contact-headline">
+          Let's build, learn, or just <em>talk</em>.
+        </h2>
+        <p class="contact-sub">
+          Whether it's an internship, a project idea, or a coffee in Debrecen &mdash;
+          my inbox is open.
+        </p>
+      </div>
+      <div class="col-lg-5">
+        <ul class="contact-list">
+          <li>
+            <span class="contact-key">Email</span>
+            <a href="mailto:Faisalkhan32001@gmail.com">Faisalkhan32001@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-key">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/FaisalKhan" target="_blank" rel="noopener">linkedin.com/in/FaisalKhan</a>
+          </li>
+          <li>
+            <span class="contact-key">Location</span>
+            <span>Debrecen, Hungary</span>
+          </li>
+          <li>
+            <span class="contact-key">Status</span>
+            <span class="status-dot"></span> Open to opportunities
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Faisal Khan. Designed &amp; built from scratch in Debrecen.</p>
+      <p class="footer-meta">Hand-coded · Bootstrap 5 · Mobile-first · No frameworks beyond what's needed.</p>
+    </footer>
+  </div>
+</section>
+
+</main>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
